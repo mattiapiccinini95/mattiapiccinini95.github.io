@@ -32,6 +32,6 @@ Hi! I am Mattia Piccinini, a [Humboldt Post-doctoral Fellow](https://www.humbold
 My research lies at the intersection of **robotics**, **machine learning**, and **control**. I develop algorithms for real-time trajectory planning, control, and estimation of autonomous robots, with a focus on **ground vehicles** in uncertain, dynamic environments. 
 I like to integrate prior knowledge of the robot dynamics into learning-based methods, such as neural networks, to enhance their **generalization to unseen scenarios** with minimal training data.
 
-A 3-minute video presentation of my Ph.D. research is available [here](https://youtu.be/sdoO9i480ZY).
+Do you want to know more about my research? Watch this [presentation](https://www.youtube.com/watch?v=jCvK8XoIIks&t=1s)!
 
 Are you passionate about AI-robotics research? :robot:<br>Then **reach out to me** to collaborate! :rocket: 
