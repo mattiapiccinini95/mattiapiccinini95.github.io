@@ -260,7 +260,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Piccinini]
-  first_name: [Mattia]
+  first_name: [Mattia, M.]
 
   style: apa
   locale: en
